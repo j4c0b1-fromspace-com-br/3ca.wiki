@@ -1,3 +1,9 @@
+* [How to edit a form already sent?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-to-edit-a-form-already-sent-)
+* [Which API permissions I need to set and how safe is it ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#which-api-permissions-i-need-to-set-and-how-safe-is-it-)
+* [Can I add more exchange wallets or Exchange Account_ID?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#can-i-add-more-exchange-wallet-or-exchange-account_id-or-no-like-11111111--222222222-or-no)
+* [What you think is better gridbot, smart trade or dca? future or spot?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#what-you-think-is-better-gridbot-smart-trade-or-dca-future-or-spot)
+* [How to get my exchange ID number ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-to-get-my-exchange-id-number-)
+* [What is dust management and why should I care?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#what-is-dust-management-and-why-should-i-care)
 
 ***
 
@@ -9,8 +15,6 @@ If you fill a NEW FORM, a new record will be added to the database and you can h
 Every time you fill up a form you will get a copy with all your responses and a LINK to that FORM direct on the email you provided in the form.
 
 So, when you need to change anything, just go to your email, look for the subject "3ca - 3commas Automated", click on the "Edit response" button, change anything you want and submit.
-
-***
 
 ## Which API permissions I need to set and how safe is it ?
 In order to permit my bots to work on your 3commas or 3c.exchange account they need this permissions :
@@ -31,16 +35,14 @@ There is no technical way to do any withdraw or manage your funds out of your ac
 
 Any changes will be recorded y 3c.exchanhe or 3commas and you also receive all notifications on your linked telegram account.
 
-## can i add more exchange wallet or Exchange Account_ID or no? like 11111111 , 222222222 or no?
+## Can I add more exchange wallets or Exchange Account_ID? (like 11111111 , 222222222)
 NO! and yes.
 
 As a master rule I recommend to always use one form for each account and inform the exchange_id.
 
 For 3commas, you can leave it blank and my bots will take care of ALL ACCOUNTS! so you must know what are you doing on this.
 
-***
-
-## what you think is better gridbot, smart trade or dca? future or spot?
+## What you think is better gridbot, smart trade or dca? future or spot?
 altogether!
 
 each one has his own top skills and strategies on harvesting profits from the market.
@@ -66,8 +68,6 @@ Futures, DO NOT USE IF YOU DO NOT KNOW HOW LEVERAGE, MARGIN, PNL, UPNL, LIQUIDAT
 If you want to do Magic with your money, you can use Futures.
 
 The magic will be a liquidation and make your money disappear!
-
-***
 
 ## How to get my exchange ID number ?
 [https://youtu.be/e3MMsjW7oqM](https://youtu.be/e3MMsjW7oqM)
