@@ -74,3 +74,34 @@ The magic will be a liquidation and make your money disappear!
 
 ## What is dust management and why should I care?
 XXX
+
+## What is the minimum amount you would advise?
+it depends on each coin because of the minimum order value, and for the number of bots you are planning to use, so the short answers is nothing less than $150 , I recommend starting with 250 or more.
+
+## How does it works?
+This is an automated process I developed to manage my bots.
+
+When the price goes above or bellow the grid limits it normally stops.
+
+My bot will manage to rebalance the GRID and continue running indefinitely.
+
+## so you have other server or you code is native in 3c now?
+The code is my property and developed to attend my demands using 3commas and 3c.exchange services and bots.
+
+My bots run on cloud servers provided by  any of this companies :
+
+AWS
+
+Google Cloud
+
+Heroku
+
+Azure
+
+Oracle
+
+Digital Ocean
+
+and other cloud providers.
+
+##
