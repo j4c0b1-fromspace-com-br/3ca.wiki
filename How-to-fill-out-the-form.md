@@ -36,9 +36,9 @@ The Exchange account ID can be found using this links  https://3commas.io/accoun
 ### Infinity Grid 
 	IMPORTANT!
 
-		To just start using the default options do not fill any options bellow! It will start to manage all your grids using the default options.
+	To just start using the default options do not fill any options bellow! It will start to manage all your grids using the default options.
 
-		Just submit the form.
+	Just submit the form.
 
 grid_custom_args : this is a place to use special arguments to do custom things just for your bots.
 
