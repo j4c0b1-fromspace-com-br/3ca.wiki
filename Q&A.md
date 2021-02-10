@@ -104,4 +104,69 @@ Digital Ocean
 
 and other cloud providers.
 
-##
+## How to use the bots I already have ?
+You can use your existent Grid bots on 3commas or 3c.exchange.
+
+The only important thing you must change on your Grid bot configs is to change from AI to MANUAL MODE.
+
+Click on your Grid bot EDIT button, change to MANUAL MODE and SAVE. Your ready to enjoy 3ca Automated infinity Grids.
+
+Of course you must fill up the form and send your API to be managed.
+
+## How to maintain different grids spread limits ?
+To make your grids to maintain the original spread limits you just need to add this special option to the custom_args :
+
+    -gkol
+
+## Is it possible to turn off the rebalancing feature on the infinity grid?
+Yes, now you can disable the rebalance option, but this will also do not turn bot back on, in case the process turn it OFF for some reason.
+
+to enable this option for all your grids, just add this on the custom_args field of the form :
+
+    -nr
+
+## To use the infinity grid, is there subscriptions fees?
+NO!
+
+This bots are made for my use, and I'm just sharing the use to bring more profits using less capital for that.
+
+Do you just need to have a 3commas account or a 3c.exchange account.
+
+Follow the process to fill the forms, copy or create some bots, and you are ready to go!
+
+## How can I see if my bots are being updated ?
+if you want to be certain that a NEW bot, or a bot that is not being updated will be adjusted,  you can turn it OFF on 3commas or 3c.exchange  web interface, and just wait for my bots to manage it, adjust the limits and turn it on!
+
+## What are Binary grids?
+XXX
+
+## How can I setup binary grids?
+if you want to use your balance at the best, you can try the Binary grid, that will use less balance, but need some adjustments in the form.
+
+look at your email, click the link to edit your form.
+
+You should set the spread to 1% and also change your grids to have just 3 on  "Grid quantity" at 3commas or 3c.exchange  using the EDIT on your grid.
+
+Remember that when you adjust your form, this will be applied to all your grids.
+
+## Is there a an explanation or screenshots or something of an "Infinity Grid" so that I can see how it differs from the normal grids?
+Sure, you can see the screen shot of a "infinity Grid"  on the Infinity grid page  and you can compare with your "normal" grids. Check the profit and the number of realized trades.
+Here is a comparison between the two types. easy to understand with an image! thanks to @gdog who kindly send the image for normal grids.
+
+## How to deal with Grid_list,  Grid_black_list and Grid_list_non ?
+The arguments for Grid_list,  Grid_black_list and Grid_list_non_stop you should use the grid number, and not the pair.
+
+Please use something like this :
+
+#389998
+
+for multiple bots use :
+
+#389998 , #389999 , #3899999
+
+## Will it work with paper trade account?
+https://t.me/Grid_mm_twap_ff_bots/3121
+
+A important update, all accounts using paper will be disabled.
+
+3commas has restricted their api limits, so there is no reason to maintain paper on prod.
