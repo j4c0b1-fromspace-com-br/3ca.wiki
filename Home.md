@@ -4,13 +4,10 @@ You will find below all the information you need to let us manage your bots. Ple
 
 ### Quick Navigation
 
-1. How to setup DCA
+| DCA                 | Grid          | Smart trades| Q&A |
+| --------------------|:-------------:| -----------:| ---:|
+| How to setup         | How to setup         | How to setup       | Link|
 
-2. How to setup Grid Bots
-
-3. How to setup Smart trades
-
-4. Q&A
 
 ### Still need help?
 
