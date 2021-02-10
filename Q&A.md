@@ -4,6 +4,23 @@
 * [What you think is better gridbot, smart trade or dca? future or spot?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#what-you-think-is-better-gridbot-smart-trade-or-dca-future-or-spot)
 * [How to get my exchange ID number ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-to-get-my-exchange-id-number-)
 * [What is dust management and why should I care?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#what-is-dust-management-and-why-should-i-care)
+* [What is the minimum amount you would advise?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#what-is-the-minimum-amount-you-would-advise)
+* [How does all of this work?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-does-it-works)
+* [So you have a server or your code is native in 3c now?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#so-you-have-other-server-or-you-code-is-native-in-3c-now)
+* [How to use the bots I already have ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-to-use-the-bots-i-already-have-)
+* [How to maintain different grids spread limits ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-to-maintain-different-grids-spread-limits-)
+* [Is it possible to turn off the rebalancing feature on the infinity grid?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#is-it-possible-to-turn-off-the-rebalancing-feature-on-the-infinity-grid)
+* [To use the infinity grid, is there subscriptions fees?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#to-use-the-infinity-grid-is-there-subscriptions-fees)
+* [How can I see if my bots are being updated ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-can-i-see-if-my-bots-are-being-updated-)
+* [What are Binary grids?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#what-are-binary-grids)
+* [How can I setup binary grids?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-can-i-setup-binary-grids)
+* [Is there a an explanation or screenshots or something of an "Infinity Grid" so that I can see how it differs from the normal grids?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#is-there-a-an-explanation-or-screenshots-or-something-of-an-infinity-grid-so-that-i-can-see-how-it-differs-from-the-normal-grids)
+* [How to deal with Grid_list,  Grid_black_list and Grid_list_non ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-to-deal-with-grid_list--grid_black_list-and-grid_list_non-)
+* [Will it work with paper trade account?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#will-it-work-with-paper-trade-account)
+
+
+
+
 
 ***
 
