@@ -1,3 +1,4 @@
+## General
 * [How to edit a form already sent?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-to-edit-a-form-already-sent-)
 * [Which API permissions I need to set and how safe is it ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#which-api-permissions-i-need-to-set-and-how-safe-is-it-)
 * [Can I add more exchange wallets or Exchange Account_ID?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#can-i-add-more-exchange-wallet-or-exchange-account_id-or-no-like-11111111--222222222-or-no)
@@ -8,23 +9,27 @@
 * [How does all of this work?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-does-it-works)
 * [So you have a server or your code is native in 3c now?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#so-you-have-other-server-or-you-code-is-native-in-3c-now)
 * [How to use the bots I already have ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-to-use-the-bots-i-already-have-)
+* [How can I see if my bots are being updated ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-can-i-see-if-my-bots-are-being-updated-)
+* [Will it work with paper trade account?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#will-it-work-with-paper-trade-account)
+
+## DCA
+
+## SmartTrades
+* [What is dust management and why should I care?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#what-is-dust-management-and-why-should-i-care)
+
+## Grid Bots
 * [How to maintain different grids spread limits ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-to-maintain-different-grids-spread-limits-)
 * [Is it possible to turn off the rebalancing feature on the infinity grid?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#is-it-possible-to-turn-off-the-rebalancing-feature-on-the-infinity-grid)
 * [To use the infinity grid, is there subscriptions fees?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#to-use-the-infinity-grid-is-there-subscriptions-fees)
-* [How can I see if my bots are being updated ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-can-i-see-if-my-bots-are-being-updated-)
 * [What are Binary grids?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#what-are-binary-grids)
 * [How can I setup binary grids?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-can-i-setup-binary-grids)
-* [Is there a an explanation or screenshots or something of an "Infinity Grid" so that I can see how it differs from the normal grids?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#is-there-a-an-explanation-or-screenshots-or-something-of-an-infinity-grid-so-that-i-can-see-how-it-differs-from-the-normal-grids)
 * [How to deal with Grid_list,  Grid_black_list and Grid_list_non ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-to-deal-with-grid_list--grid_black_list-and-grid_list_non-)
-* [Will it work with paper trade account?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#will-it-work-with-paper-trade-account)
-
-
-
+* [Is there a an explanation or screenshots or something of an "Infinity Grid" so that I can see how it differs from the normal grids?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#is-there-a-an-explanation-or-screenshots-or-something-of-an-infinity-grid-so-that-i-can-see-how-it-differs-from-the-normal-grids)
 
 
 ***
 
-##  How to edit a form already sent ?
+###  How to edit a form already sent ?
 In order to manage your options, change any information, disable or delete your form data, you must always use the same form already sent.
 
 If you fill a NEW FORM, a new record will be added to the database and you can have more then one configs for the same account and we do not want that to happen.
@@ -33,7 +38,7 @@ Every time you fill up a form you will get a copy with all your responses and a 
 
 So, when you need to change anything, just go to your email, look for the subject "3ca - 3commas Automated", click on the "Edit response" button, change anything you want and submit.
 
-## Which API permissions I need to set and how safe is it ?
+### Which API permissions I need to set and how safe is it ?
 In order to permit my bots to work on your 3commas or 3c.exchange account they need this permissions :
 
 * Bots read
@@ -52,14 +57,14 @@ There is no technical way to do any withdraw or manage your funds out of your ac
 
 Any changes will be recorded y 3c.exchanhe or 3commas and you also receive all notifications on your linked telegram account.
 
-## Can I add more exchange wallets or Exchange Account_ID? (like 11111111 , 222222222)
+### Can I add more exchange wallets or Exchange Account_ID? (like 11111111 , 222222222)
 NO! and yes.
 
 As a master rule I recommend to always use one form for each account and inform the exchange_id.
 
 For 3commas, you can leave it blank and my bots will take care of ALL ACCOUNTS! so you must know what are you doing on this.
 
-## What you think is better gridbot, smart trade or dca? future or spot?
+### What you think is better gridbot, smart trade or dca? future or spot?
 altogether!
 
 each one has his own top skills and strategies on harvesting profits from the market.
@@ -86,23 +91,23 @@ If you want to do Magic with your money, you can use Futures.
 
 The magic will be a liquidation and make your money disappear!
 
-## How to get my exchange ID number ?
+### How to get my exchange ID number ?
 [https://youtu.be/e3MMsjW7oqM](https://youtu.be/e3MMsjW7oqM)
 
-## What is dust management and why should I care?
+### What is dust management and why should I care?
 XXX
 
-## What is the minimum amount you would advise?
+### What is the minimum amount you would advise?
 it depends on each coin because of the minimum order value, and for the number of bots you are planning to use, so the short answers is nothing less than $150 , I recommend starting with 250 or more.
 
-## How does it works?
+### How does it works?
 This is an automated process I developed to manage my bots.
 
 When the price goes above or bellow the grid limits it normally stops.
 
 My bot will manage to rebalance the GRID and continue running indefinitely.
 
-## so you have other server or you code is native in 3c now?
+### so you have other server or you code is native in 3c now?
 The code is my property and developed to attend my demands using 3commas and 3c.exchange services and bots.
 
 My bots run on cloud servers provided by  any of this companies :
@@ -121,7 +126,7 @@ Digital Ocean
 
 and other cloud providers.
 
-## How to use the bots I already have ?
+### How to use the bots I already have ?
 You can use your existent Grid bots on 3commas or 3c.exchange.
 
 The only important thing you must change on your Grid bot configs is to change from AI to MANUAL MODE.
@@ -130,19 +135,19 @@ Click on your Grid bot EDIT button, change to MANUAL MODE and SAVE. Your ready t
 
 Of course you must fill up the form and send your API to be managed.
 
-## How to maintain different grids spread limits ?
+### How to maintain different grids spread limits ?
 To make your grids to maintain the original spread limits you just need to add this special option to the custom_args :
 
     -gkol
 
-## Is it possible to turn off the rebalancing feature on the infinity grid?
+### Is it possible to turn off the rebalancing feature on the infinity grid?
 Yes, now you can disable the rebalance option, but this will also do not turn bot back on, in case the process turn it OFF for some reason.
 
 to enable this option for all your grids, just add this on the custom_args field of the form :
 
     -nr
 
-## To use the infinity grid, is there subscriptions fees?
+### To use the infinity grid, is there subscriptions fees?
 NO!
 
 This bots are made for my use, and I'm just sharing the use to bring more profits using less capital for that.
@@ -151,13 +156,13 @@ Do you just need to have a 3commas account or a 3c.exchange account.
 
 Follow the process to fill the forms, copy or create some bots, and you are ready to go!
 
-## How can I see if my bots are being updated ?
+### How can I see if my bots are being updated ?
 if you want to be certain that a NEW bot, or a bot that is not being updated will be adjusted,  you can turn it OFF on 3commas or 3c.exchange  web interface, and just wait for my bots to manage it, adjust the limits and turn it on!
 
-## What are Binary grids?
+### What are Binary grids?
 XXX
 
-## How can I setup binary grids?
+### How can I setup binary grids?
 if you want to use your balance at the best, you can try the Binary grid, that will use less balance, but need some adjustments in the form.
 
 look at your email, click the link to edit your form.
@@ -166,11 +171,11 @@ You should set the spread to 1% and also change your grids to have just 3 on  "G
 
 Remember that when you adjust your form, this will be applied to all your grids.
 
-## Is there a an explanation or screenshots or something of an "Infinity Grid" so that I can see how it differs from the normal grids?
+### Is there a an explanation or screenshots or something of an "Infinity Grid" so that I can see how it differs from the normal grids?
 Sure, you can see the screen shot of a "infinity Grid"  on the Infinity grid page  and you can compare with your "normal" grids. Check the profit and the number of realized trades.
 Here is a comparison between the two types. easy to understand with an image! thanks to @gdog who kindly send the image for normal grids.
 
-## How to deal with Grid_list,  Grid_black_list and Grid_list_non ?
+### How to deal with Grid_list,  Grid_black_list and Grid_list_non ?
 The arguments for Grid_list,  Grid_black_list and Grid_list_non_stop you should use the grid number, and not the pair.
 
 Please use something like this :
@@ -181,7 +186,7 @@ for multiple bots use :
 
 #389998 , #389999 , #3899999
 
-## Will it work with paper trade account?
+### Will it work with paper trade account?
 https://t.me/Grid_mm_twap_ff_bots/3121
 
 A important update, all accounts using paper will be disabled.
