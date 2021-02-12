@@ -6,7 +6,7 @@ You will find below all the information you need to let us manage your bots. Ple
 
 | DCA                 | Grid          | Smart trades| Q&A |
 | --------------------|:-------------:| -----------:| ---:|
-| How to setup         | How to setup         | How to setup       | Link|
+| How to setup         | How to setup         | How to setup       | [Link](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A)|
 
 
 ### Still need help?
