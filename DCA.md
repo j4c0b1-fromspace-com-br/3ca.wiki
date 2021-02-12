@@ -1,3 +1,5 @@
+![](https://github.com/j4c0b1-fromspace-com-br/3ca/blob/main/3ca-dca%20bots.png)
+
 Add smart management to your existing DCA bots or copy some that we are using for a long time.
 
 To enjoy all benefits of DCA smart bots from 3cautomated you must change some configs on your exiting bots:
