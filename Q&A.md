@@ -13,6 +13,7 @@
 * [Will it work with paper trade account?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#will-it-work-with-paper-trade-account)
 
 ## DCA
+* [How can I set the minimum profit to start Green Mode ?]()
 
 ## SmartTrades
 * [What is dust management and why should I care?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#what-is-dust-management-and-why-should-i-care)
@@ -181,11 +182,11 @@ The arguments for Grid_list,  Grid_black_list and Grid_list_non_stop you should 
 
 Please use something like this :
 
-#389998
+    #389998
 
 for multiple bots use :
 
-#389998 , #389999 , #3899999
+    #389998 , #389999 , #3899999
 
 ### Will it work with paper trade account?
 https://t.me/Grid_mm_twap_ff_bots/3121
@@ -193,3 +194,10 @@ https://t.me/Grid_mm_twap_ff_bots/3121
 A important update, all accounts using paper will be disabled.
 
 3commas has restricted their api limits, so there is no reason to maintain paper on prod.
+
+### How can I set the minimum profit to start Green Mode?
+You can use one of the advanced parameters for DCA. In this case you just need to write this on the form on the "dca_custom_args " field, DCA section:
+
+     -gmpl 1.5
+
+This will set the bot to only start the green mode ( to close on green - profit) IF the actual profit crosses the 1.5 % mark.
