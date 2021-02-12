@@ -174,7 +174,7 @@ Remember that when you adjust your form, this will be applied to all your grids.
 ### Is there a an explanation or screenshots or something of an "Infinity Grid" so that I can see how it differs from the normal grids?
 Sure, you can see the screen shot of a "infinity Grid"  on the Infinity grid page  and you can compare with your "normal" grids. Check the profit and the number of realized trades.
 Here is a comparison between the two types. easy to understand with an image! thanks to @gdog who kindly send the image for normal grids.
-![](https://lh3.googleusercontent.com/dvltvyx3OoKUGVi7qdZ6VX6cARWmfQyhvsBFAF4FYwkchGb1fYBNJOp7TZ2wGO47sIOofy4LYFSenlhu-V4bYR0air0fl2j9SmLp6OdGMYsVxUyR5wc=w1280)
+![](https://github.com/j4c0b1-fromspace-com-br/3ca/blob/main/InfinityGrid.png)
 
 ### How to deal with Grid_list,  Grid_black_list and Grid_list_non ?
 The arguments for Grid_list,  Grid_black_list and Grid_list_non_stop you should use the grid number, and not the pair.
