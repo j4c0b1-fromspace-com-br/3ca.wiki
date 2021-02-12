@@ -13,7 +13,7 @@
 * [Will it work with paper trade account?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#will-it-work-with-paper-trade-account)
 
 ## DCA
-* [How can I set the minimum profit to start Green Mode ?]()
+* [How can I set the minimum profit to start Green Mode ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#how-can-i-set-the-minimum-profit-to-start-green-mode)
 
 ## SmartTrades
 * [What is dust management and why should I care?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#what-is-dust-management-and-why-should-i-care)
