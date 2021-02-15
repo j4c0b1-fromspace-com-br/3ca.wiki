@@ -1,31 +1,31 @@
 ## General
-* [How to edit a form already sent?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-to-edit-a-form-already-sent-)
-* [Which API permissions I need to set and how safe is it ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#which-api-permissions-i-need-to-set-and-how-safe-is-it-)
-* [Can I add more exchange wallets or Exchange Account_ID?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#can-i-add-more-exchange-wallet-or-exchange-account_id-or-no-like-11111111--222222222-or-no)
-* [What you think is better gridbot, smart trade or dca? future or spot?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#what-you-think-is-better-gridbot-smart-trade-or-dca-future-or-spot)
-* [How to get my exchange ID number ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-to-get-my-exchange-id-number-)
-* [What is dust management and why should I care?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#what-is-dust-management-and-why-should-i-care)
-* [What is the minimum amount you would advise?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#what-is-the-minimum-amount-you-would-advise)
-* [How does all of this work?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-does-it-works)
-* [So you have a server or your code is native in 3c now?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#so-you-have-other-server-or-you-code-is-native-in-3c-now)
-* [How to use the bots I already have ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-to-use-the-bots-i-already-have-)
-* [How can I see if my bots are being updated ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-can-i-see-if-my-bots-are-being-updated-)
-* [Will it work with paper trade account?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#will-it-work-with-paper-trade-account)
+* [How to edit a form already sent?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#how-to-edit-a-form-already-sent-)
+* [Which API permissions I need to set and how safe is it ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#which-api-permissions-i-need-to-set-and-how-safe-is-it-)
+* [Can I add more exchange wallets or Exchange Account_ID?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#can-i-add-more-exchange-wallet-or-exchange-account_id-or-no-like-11111111--222222222-or-no)
+* [What you think is better gridbot, smart trade or dca? future or spot?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#what-you-think-is-better-gridbot-smart-trade-or-dca-future-or-spot)
+* [How to get my exchange ID number ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#how-to-get-my-exchange-id-number-)
+* [What is dust management and why should I care?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#what-is-dust-management-and-why-should-i-care)
+* [What is the minimum amount you would advise?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#what-is-the-minimum-amount-you-would-advise)
+* [How does all of this work?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#how-does-it-works)
+* [So you have a server or your code is native in 3c now?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#so-you-have-other-server-or-you-code-is-native-in-3c-now)
+* [How to use the bots I already have ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#how-to-use-the-bots-i-already-have-)
+* [How can I see if my bots are being updated ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#how-can-i-see-if-my-bots-are-being-updated-)
+* [Will it work with paper trade account?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#will-it-work-with-paper-trade-account)
 
 ## DCA
 * [How can I set the minimum profit to start Green Mode ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#how-can-i-set-the-minimum-profit-to-start-green-mode)
 
 ## SmartTrades
-* [What is dust management and why should I care?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#what-is-dust-management-and-why-should-i-care)
+* [What is dust management and why should I care?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#what-is-dust-management-and-why-should-i-care)
 
 ## Grid Bots
-* [How to maintain different grids spread limits ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-to-maintain-different-grids-spread-limits-)
-* [Is it possible to turn off the rebalancing feature on the infinity grid?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#is-it-possible-to-turn-off-the-rebalancing-feature-on-the-infinity-grid)
-* [To use the infinity grid, is there subscriptions fees?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#to-use-the-infinity-grid-is-there-subscriptions-fees)
-* [What are Binary grids?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#what-are-binary-grids)
-* [How can I setup binary grids?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-can-i-setup-binary-grids)
-* [How to deal with Grid_list,  Grid_black_list and Grid_list_non ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#how-to-deal-with-grid_list--grid_black_list-and-grid_list_non-)
-* [Is there a an explanation or screenshots or something of an "Infinity Grid" so that I can see how it differs from the normal grids?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/Q&A#is-there-a-an-explanation-or-screenshots-or-something-of-an-infinity-grid-so-that-i-can-see-how-it-differs-from-the-normal-grids)
+* [How to maintain different grids spread limits ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#how-to-maintain-different-grids-spread-limits-)
+* [Is it possible to turn off the rebalancing feature on the infinity grid?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#is-it-possible-to-turn-off-the-rebalancing-feature-on-the-infinity-grid)
+* [To use the infinity grid, is there subscriptions fees?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#to-use-the-infinity-grid-is-there-subscriptions-fees)
+* [What are Binary grids?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#what-are-binary-grids)
+* [How can I setup binary grids?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#how-can-i-setup-binary-grids)
+* [How to deal with Grid_list,  Grid_black_list and Grid_list_non ?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#how-to-deal-with-grid_list--grid_black_list-and-grid_list_non-)
+* [Is there a an explanation or screenshots or something of an "Infinity Grid" so that I can see how it differs from the normal grids?](https://github.com/j4c0b1-fromspace-com-br/3ca/wiki/FAQs#is-there-a-an-explanation-or-screenshots-or-something-of-an-infinity-grid-so-that-i-can-see-how-it-differs-from-the-normal-grids)
 
 
 ***
