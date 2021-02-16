@@ -62,5 +62,5 @@ the model for a good signal message will be like this :
         "timestamp": "{{timenow}}",
         "timeframe" : "{{interval}}",
         "strategy.order.action}" : "{{strategy.order.action}}",
-        "ohlcv": [{{close}}, {{open}}, {{high}}, {{low}}, '{{time}}', {{volume}}]
+        "ohlcv": [{{close}}, {{open}}, {{high}}, {{low}}, "{{time}}", {{volume}}]
     }
