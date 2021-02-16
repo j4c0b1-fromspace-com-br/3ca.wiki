@@ -58,5 +58,7 @@ the model for a good signal message will be like this :
         "symbol": "{{ticker}}",
         "price": "None",
         "leverage": "cross",
-        "key": "f818b343dbb23331436e504b529b4e635439bbae80f944e1be18098e"
+        "key": "f818b343dbb23331436e504b529b4e635439bbae80f944e1be18098e",
+        "timestamp": "{{timenow}}",
+        "ohlcv": [{{close}}, {{open}}, {{high}}, {{low}}, {{time}}, {{volume}}]
     }
