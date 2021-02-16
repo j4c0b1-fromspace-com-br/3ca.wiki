@@ -24,3 +24,6 @@ the model for a good singal messga will be like this :
 	"leverage": "cross",
 	"key": "f818b343dbb23331436e504b529b4e635439bbae80f944e1be18098e"
 }
+### Trading view
+
+[How to use a variable value in alert](https://www.tradingview.com/support/solutions/43000531021-how-to-use-a-variable-value-in-alert/)
