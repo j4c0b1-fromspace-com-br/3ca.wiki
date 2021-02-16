@@ -56,9 +56,9 @@ the model for a good signal message will be like this :
         "side": "buy",
         "amount": "500",
         "symbol": "{{ticker}}",
-        "price": "None",
+        "price": "{{close}}",
         "leverage": "cross",
         "key": "f818b343dbb23331436e504b529b4e635439bbae80f944e1be18098e",
         "timestamp": "{{timenow}}",
-        "ohlcv": [{{close}}, {{open}}, {{high}}, {{low}}, {{time}}, {{volume}}]
+        "ohlcv": [{{close}}, {{open}}, {{high}}, {{low}}, '{{time}}', {{volume}}]
     }
