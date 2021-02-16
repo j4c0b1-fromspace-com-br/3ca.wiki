@@ -60,5 +60,7 @@ the model for a good signal message will be like this :
         "leverage": "cross",
         "key": "f818b343dbb23331436e504b529b4e635439bbae80f944e1be18098e",
         "timestamp": "{{timenow}}",
+        "timeframe" : "{{interval}}",
+        "strategy.order.action}" : "{{strategy.order.action}}",
         "ohlcv": [{{close}}, {{open}}, {{high}}, {{low}}, '{{time}}', {{volume}}]
     }
