@@ -26,7 +26,7 @@ the model for a good signal message will be like this :
 
   
 
-    }
+    {
         "name": "S2F",
         "private": "true",
         "exchange": "binance",
